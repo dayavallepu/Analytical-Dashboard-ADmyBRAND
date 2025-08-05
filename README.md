@@ -268,7 +268,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 npm install
 npm run dev
 ```
-
+## Sample Output
 
 <img width="1857" height="930" alt="Screenshot 2025-08-05 193142" src="https://github.com/user-attachments/assets/fcb720c1-be30-4aa8-b43d-715cf75d5a9b" />
 <img width="1855" height="929" alt="Screenshot 2025-08-05 193212" src="https://github.com/user-attachments/assets/05b8c32e-c4c2-4fd9-a3ed-c416624c6922" />
